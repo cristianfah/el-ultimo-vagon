@@ -1,0 +1,362 @@
+{
+ "leyenda": [
+  [
+   "Martina",
+   "#d4b98c"
+  ],
+  [
+   "Tomás",
+   "#23366b"
+  ],
+  [
+   "Diego",
+   "#9b9877"
+  ],
+  [
+   "Carmen",
+   "#86b6d9"
+  ],
+  [
+   "Iván",
+   "#5c3f2a"
+  ],
+  [
+   "Hugo",
+   "#b0823c"
+  ],
+  [
+   "hombre camisa azul",
+   "#1f5fd1"
+  ],
+  [
+   "esposa",
+   "#efe6cf"
+  ],
+  [
+   "lectora",
+   "#8a3a46"
+  ],
+  [
+   "joven",
+   "#6f7d6a"
+  ],
+  [
+   "captor",
+   "#9aa3aa"
+  ],
+  [
+   "pasajeros",
+   "#7c7c7c"
+  ],
+  [
+   "infectados",
+   "#262626"
+  ]
+ ],
+ "bloques": {
+  "b0": "El maletín",
+  "b1": "El recuerdo",
+  "b2": "El regreso",
+  "b3": "El maletín se abre",
+  "b4": "El grito",
+  "b5": "La huida",
+  "b6": "El encierro",
+  "b7": "Diego"
+ },
+ "layout": {
+  "b0": "Vagón 2: pasillo al centro, ventanas en los dos muros, frente hacia +z. La pareja en la fila del medio, lado izquierdo (él en la ventana, ella en el pasillo); el maletín bajo el asiento de él, por el lado del pasillo. La lectora más atrás, al otro lado del pasillo.",
+  "b1": "Martina, de espaldas contra la puerta del fondo del vagón 2. Flashes: cuarto de concreto, una silla sin brazos al centro, la pantalla en el muro derecho.",
+  "b2": "Vagón 5: Martina en la ventana (izquierda del cuadro visto de frente), Tomás en el pasillo (derecha). La ventana siempre del lado de Martina.",
+  "b3": "Vagón 2, mismo set y mismas marcas del bloque 0. La lectora más atrás, al otro lado del pasillo, mirando hacia la pareja.",
+  "b4": "Vagón 5: puerta delantera (infectados) al frente; puerta trasera (Hugo, hacia el fuelle) atrás. Iván y Carmen más adelante que Martina y Tomás.",
+  "b5": "Fuelle angosto sin ventanas: la puerta del vagón 5 (con ventanita) de un lado y la del último vagón (cerradura y manija a la derecha vista desde el fuelle) del otro.",
+  "b6": "Último vagón: una sola puerta (ventanita, tubo frío encima); asientos 2+2 mirando a la puerta; al fondo la ventana trasera negra y la cabina del revisor a la izquierda. Martina a la izquierda de Tomás mirando la puerta.",
+  "b7": "Último vagón, mismas marcas del bloque 6. Desde el lado de la puerta: Martina a la derecha del cuadro, Tomás a la izquierda. Diego afuera, en el fuelle, detrás de la ventanita."
+ },
+ "planos": {
+  "b0_p1": {
+   "camara": "Perfil desde el pasillo · 85 mm · ojos · mínima, respira",
+   "pasa": [
+    "Primerísimo plano de perfil.",
+    "Sus ojos recorren el pasillo y vuelven."
+   ]
+  },
+  "b0_p2": {
+   "camara": "A ras de piso desde el pasillo · 30 mm · fija",
+   "pasa": [
+    "Su mano empuja el maletín bajo el asiento.",
+    "Se traba en el riel; lo termina con la bota."
+   ]
+  },
+  "b0_p3": {
+   "camara": "De frente desde dos filas adelante · 35 mm · paneo corto a Martina",
+   "pasa": [
+    "El hombre se remueve y ronca.",
+    "Paneo corto hacia Martina, congelada."
+   ]
+  },
+  "b0_p4": {
+   "camara": "Desde la altura del asiento hacia la cola · 28 mm · fija",
+   "pasa": [
+    "Martina se aleja sin mirar atrás.",
+    "La lectora da vuelta una página al fondo."
+   ]
+  },
+  "b1_p1": {
+   "camara": "De frente, 1,7 m · 50 mm · fija",
+   "pasa": [
+    "Contra la puerta, cierra los ojos.",
+    "Se aprieta la muñeca derecha."
+   ]
+  },
+  "b1_f1": {
+   "camara": "Mismo lugar del cuadro · 50 mm · fija",
+   "pasa": [
+    "Las muñecas amarradas con cinta sobre los muslos.",
+    "Tira y la cinta no cede."
+   ]
+  },
+  "b1_f2": {
+   "camara": "Picado sobre el hombro izquierdo del captor · 32 mm",
+   "pasa": [
+    "La figura enmascarada deja el maletín en sus rodillas."
+   ]
+  },
+  "b1_f3": {
+   "camara": "La pantalla llena el cuadro · 40 mm · empuje leve",
+   "pasa": [
+    "Foto de Tomás en un andén.",
+    "Único texto «VAGÓN 2», grande, en post."
+   ]
+  },
+  "b1_p2": {
+   "camara": "Mismo encuadre que b1_p1 · 50 mm · fija",
+   "pasa": [
+    "Abre los ojos, se estira la manga.",
+    "Empuja la puerta."
+   ]
+  },
+  "b2_p1": {
+   "camara": "De frente sobre el respaldo de adelante · 28 mm · en mano muy suave",
+   "pasa": [
+    "Ella se deja caer; él pregunta.",
+    "«En el baño», sin mirarlo."
+   ]
+  },
+  "b2_p2": {
+   "camara": "Inserto del regazo · 50 mm · fija",
+   "pasa": [
+    "Se le ve la marca roja; baja la manga de un tirón."
+   ]
+  },
+  "b2_p3": {
+   "camara": "Sobre el hombro de ella · 50 mm · se acerca solo mientras pregunta",
+   "pasa": [
+    "Tomás a la derecha, mirando a la izquierda.",
+    "Pregunta por el papá."
+   ]
+  },
+  "b2_p4": {
+   "camara": "Desde el lado de Tomás · 50 mm · quieta",
+   "pasa": [
+    "Martina a la izquierda, mirando al frente.",
+    "«No… Esa era la idea.»; la mano de él cubre la suya."
+   ]
+  },
+  "b3_p1": {
+   "camara": "Mismo encuadre que b0_p2 · 30 mm · fija",
+   "pasa": [
+    "Los cierres saltan solos; la tapa se levanta un dedo."
+   ]
+  },
+  "b3_p2": {
+   "camara": "Desde el pasillo, bajo · 28 mm · sube con la niebla",
+   "pasa": [
+    "La niebla sale y sube por las piernas del hombre."
+   ]
+  },
+  "b3_p3": {
+   "camara": "De frente sobre el respaldo · 32 mm · en mano leve",
+   "pasa": [
+    "Despierta tosiendo; la mano al cuello.",
+    "Ella duerme a la derecha."
+   ]
+  },
+  "b3_p4": {
+   "camara": "De frente · 65 mm · quieta",
+   "pasa": [
+    "Ojos blancos, venas oscuras.",
+    "La cabeza gira hacia ella (derecha)."
+   ]
+  },
+  "b3_p5": {
+   "camara": "De frente · 30 mm · sacudida en el impacto",
+   "pasa": [
+    "Se lanza sobre ella; corte en el impacto."
+   ]
+  },
+  "b3_p6": {
+   "camara": "Desde el pasillo · 28 mm · llega tarde a la lectora",
+   "pasa": [
+    "La lectora se para y grita; el libro cae.",
+    "La niebla cubre el piso."
+   ]
+  },
+  "b4_p1": {
+   "camara": "Hacia la puerta delantera, ojos de alguien sentado · 28 mm · en mano leve",
+   "pasa": [
+    "Las cabezas se levantan en ola."
+   ]
+  },
+  "b4_p2": {
+   "camara": "Desde enfrente · 65 mm · en mano",
+   "pasa": [
+    "Ella sabe; su mano izquierda en el brazo de Tomás.",
+    "Él gira hacia ella."
+   ]
+  },
+  "b4_p3": {
+   "camara": "General desde el frente · 24 mm · fija",
+   "pasa": [
+    "Se apagan las luces; medio segundo de negro; entra el rojo."
+   ]
+  },
+  "b4_p4": {
+   "camara": "La ventanita de la puerta delantera · 40 mm · avance seco con el golpe",
+   "pasa": [
+    "Siluetas se estrellan contra el vidrio."
+   ]
+  },
+  "b4_p5": {
+   "camara": "Barrido desde la puerta delantera hasta Hugo · 28 mm",
+   "pasa": [
+    "La puerta trasera se abre; todos giran.",
+    "Pitazo; «¡Al último vagón! ¡Rápido!»"
+   ]
+  },
+  "b4_p6": {
+   "camara": "Corre de espaldas delante del grupo · 28 mm",
+   "pasa": [
+    "Estampida hacia Hugo; Tomás arrastra a Martina.",
+    "La puerta delantera revienta al fondo."
+   ]
+  },
+  "b5_p1": {
+   "camara": "Cerradura desde la derecha · 40 mm · en mano",
+   "pasa": [
+    "La llave se traba; Hugo la fuerza."
+   ]
+  },
+  "b5_p2": {
+   "camara": "Desde la puerta del último vagón, alto · 20 mm · en mano",
+   "pasa": [
+    "Iván cierra de un golpe; empuja al grupo.",
+    "Los infectados se acercan por el vidrio."
+   ]
+  },
+  "b5_p3": {
+   "camara": "Hacia la ventanita del vagón 5, alto · 26 mm · sacudida",
+   "pasa": [
+    "El vidrio revienta; un brazo agarra a Carmen."
+   ]
+  },
+  "b5_p4": {
+   "camara": "Desde el lado izquierdo · 28 mm · en mano",
+   "pasa": [
+    "Apoya la palma derecha en los vidrios.",
+    "Iván la arranca."
+   ]
+  },
+  "b5_p5": {
+   "camara": "Inserto de la palma · 50 mm",
+   "pasa": [
+    "Corte fino y mancha negra rojiza en la palma derecha."
+   ]
+  },
+  "b5_p6": {
+   "camara": "Mismo encuadre que b5_p1 · 40 mm",
+   "pasa": [
+    "La llave gira, clac; Hugo empuja la puerta."
+   ]
+  },
+  "b5_p7": {
+   "camara": "Desde dentro del último vagón · 24 mm · retrocede",
+   "pasa": [
+    "Entran en tropel y tropiezan."
+   ]
+  },
+  "b5_p8": {
+   "camara": "La puerta desde adentro, desde la derecha · 32 mm",
+   "pasa": [
+    "Hugo cierra con el cuerpo, aplasta la mano, cierra con llave."
+   ]
+  },
+  "b5_p9": {
+   "camara": "La ventanita · 45 mm · el impacto sacude",
+   "pasa": [
+    "Una cara se estrella y mancha el vidrio."
+   ]
+  },
+  "b6_p1": {
+   "camara": "Desde el fondo hacia la puerta, bajo · 26 mm · fija",
+   "pasa": [
+    "Golpes; el grupo retrocede hacia nosotros.",
+    "Un grito lejano; los golpes paran."
+   ]
+  },
+  "b6_p2": {
+   "camara": "Desde la puerta · 40 mm · fija",
+   "pasa": [
+    "Se mira la palma, cierra el puño, lo esconde.",
+    "Mira si alguien la vio."
+   ]
+  },
+  "b6_p3": {
+   "camara": "Desde la puerta · 28 mm · fija",
+   "pasa": [
+    "Tomás (izquierda) la mira; Martina (derecha) mira el piso."
+   ]
+  },
+  "b7_p1": {
+   "camara": "Detrás del grupo · 35 mm · en mano leve",
+   "pasa": [
+    "Tres golpes de persona.",
+    "Todos levantan la cabeza."
+   ]
+  },
+  "b7_p2": {
+   "camara": "La ventanita desde adentro · 40 mm · se acerca lento",
+   "pasa": [
+    "Diego aparece; «¡Martina! ¡Martina, ábreme!»",
+    "Mira hacia atrás: sombras."
+   ]
+  },
+  "b7_p3": {
+   "camara": "Desde la puerta · 40 mm · en mano leve",
+   "pasa": [
+    "Martina a la derecha, enfocada.",
+    "Las cabezas se giran hacia ella, una por una."
+   ]
+  },
+  "b7_p4": {
+   "camara": "Desde la puerta · 40 mm · quieta",
+   "pasa": [
+    "Tomás a la izquierda, mirando a la derecha.",
+    "«¿No estabas en el baño?»"
+   ]
+  },
+  "b7_p5": {
+   "camara": "La ventanita · 45 mm · en mano",
+   "pasa": [
+    "Diego golpea con la palma izquierda; mira atrás."
+   ]
+  },
+  "b7_p6": {
+   "camara": "Desde la puerta · 40 mm · fija",
+   "pasa": [
+    "Mira a Tomás y después la manija.",
+    "Corte cuando sus ojos llegan a la manija."
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+# Bitácora · prueba barata del cap. 1
+
+### 2026-11-29 · instrucción de Cristián
+- Prueba aparte del piloto: el cap. 1 completo en gris, con Blockout; rama nueva `claude/prueba-barata-cap01`; guion v10 tal cual; la puesta en escena la repienso yo y debe pasar la checklist de 6 reglas del 07 con las marcas del guionista; duración = acción + 0,5 s.
+- Personajes: cilindros con el color de cada uno (#rrggbb) y un cono de nariz. Set fijo una vez, en 9:16, una cámara por plano. No mezclar con Blender.
+- Entregables: animatic gris (MP4 9:16) y storyboard; tabla de cambios; un prompt por plano con la línea de los cilindros; `notas_guion_cap01.md`. Cero generaciones pagadas sin su OK.
+- Agregado después: **voces nativas del modelo, no las de ElevenLabs**, y **una prueba también en Seedance 480p draft**.
+
+### 2026-11-29 · instalación
+- Este Mac no tenía Node (Blockout pide 20 o más). Con OK de Cristián: Node v26.13.1 LTS de nodejs.org (29 MB), hash verificado contra el oficial, instalado en `~/.local/node` sin administrador.
+- Plugin `blockout@blockout` instalado (scope usuario). Revisado antes: MIT, dos hooks (`Stop`, `UserPromptSubmit`) que no hacen nada si el lienzo no corre.
+- `/blockout:start` no carga en esta sesión porque empezó antes de instalar el plugin. Se maneja el lienzo con su CLI `canvas` (acceso corto en `~/.local/bin/canvas`). El chat del lienzo necesita una sesión nueva.
+
+### 2026-11-29 · reglas de dirección
+- La página de @sirlifehacker arma las tarjetas con JavaScript; las 24 reglas se sacaron del código de la página. Se usan las 6 del 07.
+
+### 2026-11-29 · el gris
+- Set: vagón 2 (x = 12) y vagón 5 (x = 0) con el mismo módulo (asientos 2+2, pasillo de 0,6 m, ventanas como huecos, puertas con ventanita), fuelle de 2,5 m, último vagón con una sola puerta y la cabina al fondo a la izquierda, y el cuarto del rapto. El capítulo es una sola acción continua de 71,5 s; cada plano la mira desde su cámara.
+- Primera vuelta: los planos cerrados se llenaban con el color de un cilindro (cámara a 0,3–0,8 m). Se rehízo cada cámara con la distancia que da el ancho de cuadro pedido: distancia = ancho × lente / 20,25 mm (en 9:16 el ancho del sensor full frame es 20,25 mm).
+- Otros arreglos: asientos con hueco abajo (para ver el maletín), sin vidrio opaco en las ventanitas (tapaba a Diego y a los infectados), Diego en otro color (se confundía con Martina), Iván y Hugo fuera de los ejes de los planos tomados desde la puerta.
+- **Exportación:** `canvas export` del capítulo entero salió roto (repetía un cuadro desde el plano 15). Se exportó plano por plano y se unió con ffmpeg: 71,5 s, 1.716 cuadros, verificado en cinco tiempos.
+- Resultado: 43 planos; 25 con cambios de puesta en escena y 18 iguales a la v10 porque ya pasaban la checklist.
+
+### 2026-11-29 · saldo de Kling (corregido)
+- Primero escribí que Kling tenía solo 176 créditos: era lo que daba el MCP. **Error mío: Cristián mostró la web con 3.242** (0 de plan + 176 de recarga + 3.066 de bonificación; 3.000 de esos vencen el 18-dic-2026).
+- El MCP sigue viendo 176: los de bonificación sirven solo en la web y la app de Kling. Propuesta corregida en `propuesta_render.md`.
+- Gasto de esta prueba: **0 créditos, 0 USD**.
