@@ -1,5 +1,7 @@
 # Prueba barata del cap. 1 (gris en Blockout)
 
+**Estado: concluida el 29-nov-2026, esperando el feedback de Cristián. Para retomar, leer primero [`ESTADO_Y_TRASPASO.md`](ESTADO_Y_TRASPASO.md).**
+
 Prueba aparte del piloto. Rama `claude/prueba-barata-cap01`, sin mergear. El piloto en Blender sigue en `claude/piloto-cap01` y no se tocó.
 
 El guion es `guion/cap01/cap01_v10.md` tal cual: mismas líneas y mismo orden de beats. La puesta en escena es nueva y se puede regenerar entera con un script.

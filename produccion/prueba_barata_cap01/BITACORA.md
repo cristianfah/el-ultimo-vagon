@@ -39,3 +39,13 @@
 - **Costo:** ~11,4 USD (H3 5,03 medido con `reference_tokens`; Seedance ~6,33 estimado). Antes había estimado ~8,4 USD: no conté los tokens de referencia de H3, que costaron 3,01 USD.
 - `blockout/montar_render.py` arma el primer corte del capítulo plano por plano (71,5 s, 1.716 cuadros), con el gris donde falta Kling y en b1_f3. Corregido un cuadro que faltaba por plano: los grises por plano traen un cuadro menos.
 - Revisión en `revision_render_v1.md`: 9 llamadas sirven y 4 hay que repetir o ajustar (c01, c01f, c03a, c06b). El audio todavía no se escucha.
+
+### 2026-11-29 · cierre
+- Cristián da la prueba por concluida: «deja la prueba como concluida, documenta todo, seguimos en otro momento tengo feedback que dar».
+- Binarios al Drive, en la carpeta `prueba_barata_cap01 · render v1 2026-11-29` (16 archivos):
+  - el corte comprimido;
+  - las 14 tomas originales en 6 zips de menos de 7 MB, y además comprimidas;
+  - el animatic gris y su versión QA;
+  - los grises por llamada, las hojas de revisión y el storyboard;
+  - `estado_fal_render_v1.json`, con los request_id, los draft_id y las URL de fal.
+- Traspaso para otro agente en `ESTADO_Y_TRASPASO.md`. No queda nada en curso ni pagado pendiente.
