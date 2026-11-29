@@ -33,3 +33,9 @@
 - Checklist del prompter: cada cámara dice fija o en mano; los planos fijos llevan «No push-in, no drift». Se completaron 6 planos que no lo decían (b0_p3, b3_p2, b3_p5, b4_p4, b5_p5, b7_p2) y se regeneró `prompts_video.md`.
 - Cada llamada lleva la hoja de identidad de cada personaje con nombre que aparece en ella, aunque la ficha del plano no la pidiera (por ejemplo, Martina y Tomás en c05a).
 - Costo estimado: ~8,4 USD en fal (H3 Max ~2,1 más el extra no publicado de tokens del video de referencia; Seedance draft ~6,3) + 360 créditos de Kling web. Nada generado todavía.
+
+### 2026-11-29 · render v1 en fal (con OK de Cristián: «Sí, corre fal»)
+- Se subieron a fal 20 hojas de referencia y 14 grises por llamada. Se corrieron 14 llamadas: 10 en H3 Max 480p (incluida c05a para comparar) y 4 en Seedance 2.5 draft. Todas terminaron, todas con audio nativo. Los MP4 están en la carpeta de trabajo (`render_v1/`), no en git.
+- **Costo:** ~11,4 USD (H3 5,03 medido con `reference_tokens`; Seedance ~6,33 estimado). Antes había estimado ~8,4 USD: no conté los tokens de referencia de H3, que costaron 3,01 USD.
+- `blockout/montar_render.py` arma el primer corte del capítulo plano por plano (71,5 s, 1.716 cuadros), con el gris donde falta Kling y en b1_f3. Corregido un cuadro que faltaba por plano: los grises por plano traen un cuadro menos.
+- Revisión en `revision_render_v1.md`: 9 llamadas sirven y 4 hay que repetir o ajustar (c01, c01f, c03a, c06b). El audio todavía no se escucha.
