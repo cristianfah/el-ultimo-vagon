@@ -69,3 +69,21 @@ Cinco tramos de 4 s, elegidos porque son donde más puede fallar: voces nativas 
 | Seedance 2.5 480p draft (todo) | ~22,5 USD | ~31 USD |
 
 **Mi recomendación:** Kling 720p para todo en la web, con los créditos de bonificación (1.356 de 3.066, antes del 18-dic): no cuesta plata. Seedance draft queda como comparación y como respaldo en las tomas donde Kling falle la voz.
+
+## Ruta mixta pedida por Cristián (29-nov)
+
+Precios leídos hoy en las páginas de fal. El de H3 Max no incluye un extra por el video de referencia: fal no publica cuántos tokens cuenta un video. El resultado trae `reference_tokens`, así que se mide en la primera llamada.
+
+| Modelo | Llamadas | Seg. | Tarifa | Costo |
+|---|---|---:|---|---:|
+| **H3 Max** (fal, barato) | c00a · c00b · c01 · c01f · c03a · c04a · c05b · c05i · c06b | 29,2 | 0,05 USD/s a 480p · 0,08 a 768p (+ tokens de referencia sobre 4.096) | **1,5 USD** a 480p · **2,3 USD** a 768p |
+| **Seedance 2.5** (fal, detalle y movimiento) | c03b (el infectado se lanza) · c04b (Hugo y la estampida) · c05a (la llave, el vidrio revienta, el brazo agarra a Carmen) · c06a (Hugo aplasta la mano, la cara en el vidrio) | 20 | con video de referencia se cobra entrada + salida: ~0,26 USD/s a 480p o draft · ~0,57 a 720p | **5,3 USD** draft · **11,3 USD** 720p |
+| **Kling 4.0** (web, créditos de bonificación) | c02a · c02b · c07a · c07b (las escenas con diálogo) | 26 | 12 créditos/s (medido por el MCP; en la web está sin verificar) | **312 créditos** |
+| Comparación | c05a también en H3 Max 768p | 4 | | 0,3 USD |
+
+- **Total de una toma:** ~7,9 USD + 312 créditos con Seedance draft, o ~13,9 USD + 312 créditos con Seedance 720p. Si se toma el draft, los planos buenos se pueden completar a 1080p con su `draft_id` (14 días). El precio de completar no está publicado.
+- **Más barato aún:** Seedance 2.5 Flash, ~3,3 USD a 480p o ~7,4 a 720p para las mismas 4 llamadas, a cambio de menos calidad.
+- **Prompts:** cada llamada sale de `prompts_video.md` (marcas, un segundo antes, cámara del gris, voces nativas, AUDIO LOCK), adaptado a cómo nombra cada modelo sus referencias:
+  - Seedance: `@Image1`, `@Video1`.
+  - H3 Max: `Image 1`, `Video 1`, con `prompt_expansion_mode: "disabled"` para que fal no reescriba la dirección.
+  - Kling web: el texto tal cual, con el MP4 del gris de referencia.
