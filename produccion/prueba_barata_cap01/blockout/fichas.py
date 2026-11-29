@@ -40,7 +40,7 @@ ficha("b0_p2", "A ras de piso desde el pasillo · 30 mm · fija", ["Su mano empu
 ficha("b0_p3", "De frente desde dos filas adelante · 35 mm · paneo corto a Martina", ["El hombre se remueve y ronca.", "Paneo corto hacia Martina, congelada."],
       "Cámara por encima del respaldo de adelante; el paneo espera el ronquido.", "El paneo nace del ronquido (motivo), no corre solo; el respaldo ensucia el cuadro.",
       ["the man in the blue shirt", "his wife", "MARTINA"], "The man, asleep against the window with his wife asleep on his shoulder, stirs, snores once and his head slides down the glass. Martina, standing in the aisle at the edge of frame, freezes with her hand on the seat back. GOAL: not be seen. TACTIC: become still.",
-      "Medium shot over the seat back in front, 35mm; holds on him; at 0.6s a short quick pan to her (because she is what we fear for), then holds.", "The short snore; rail rhythm.",
+      "Medium shot over the seat back in front, 35mm, on a tripod (not handheld); holds on him; at 0.6s a short quick pan to her (because she is what we fear for), then holds.", "The short snore; rail rhythm.",
       marks="[T] Martina's hand grips the seat back.", refs=("HOJA_martina", "HOJA_extra_pareja_camisa_azul", "F08_v2_ambar_bajo"))
 ficha("b0_p4", "Desde la altura del asiento hacia la cola · 28 mm · fija", ["Martina se aleja sin mirar atrás.", "La lectora da vuelta una página al fondo."],
       "Igual a la v10.", "Ya cumple: el secreto queda quieto en primer término y el único movimiento del fondo es la página.",
@@ -101,7 +101,7 @@ ficha("b3_p1", "Mismo encuadre que b0_p2 · 30 mm · fija", ["Los cierres saltan
 ficha("b3_p2", "Desde el pasillo, bajo · 28 mm · sube con la niebla", ["La niebla sale y sube por las piernas del hombre."],
       "La cámara sube porque sube la niebla.", "Motivo del movimiento: la sigue, no se adelanta.",
       ["the man in the blue shirt (legs)"], "A thin white mist slides out of the gap, crawls across the floor between the man's shoes and climbs up his legs.",
-      "Low from the aisle, 28mm; tilts up slowly with the mist, from his shoes to his knees.", "A thin hiss.", refs=("HOJA_extra_pareja_camisa_azul", "PROP_maletin_v2"))
+      "Low from the aisle, 28mm, on a tripod (not handheld); tilts up slowly with the mist, from his shoes to his knees.", "A thin hiss.", refs=("HOJA_extra_pareja_camisa_azul", "PROP_maletin_v2"))
 ficha("b3_p3", "De frente sobre el respaldo · 32 mm · en mano leve", ["Despierta tosiendo; la mano al cuello.", "Ella duerme a la derecha."],
       "Igual a la v10, sobre el respaldo de adelante.", "Ya cumple.",
       ["the man in the blue shirt", "his wife (asleep, frame right)"], "He wakes coughing hard, bent over; his wife sleeps on his shoulder, aisle seat, frame right. He looks down: the mist reaches his chest. His RIGHT hand goes to his throat.",
@@ -113,7 +113,7 @@ ficha("b3_p4", "De frente · 65 mm · quieta", ["Ojos blancos, venas oscuras.", 
 ficha("b3_p5", "De frente · 30 mm · sacudida en el impacto", ["Se lanza sobre ella; corte en el impacto."],
       "La sacudida empieza en el golpe, no antes.", "La cámara reacciona a algo que pasa.",
       ["the infected man", "his wife"], "He lunges at her toward frame right. Cut on the impact.",
-      "Medium shot, 30mm; the camera jolts 2–4 frames after the impact.", "The hit.", refs=("ESTADO_hombre_azul_infectado", "HOJA_extra_pareja_camisa_azul"))
+      "Medium shot, 30mm, locked off until the impact; then the camera jolts for 2–4 frames and settles.", "The hit.", refs=("ESTADO_hombre_azul_infectado", "HOJA_extra_pareja_camisa_azul"))
 ficha("b3_p6", "Desde el pasillo · 28 mm · llega tarde a la lectora", ["La lectora se para y grita; el libro cae.", "La niebla cubre el piso."],
       "La cámara parte en el ataque y llega tarde a la lectora.", "«Llega tarde al grito»: el retraso es el miedo de quien sostiene la cámara.",
       ["the woman reading", "passengers waking up", "the attack (soft, frame left)"], "Across the aisle, the woman reading jumps up and screams; her book falls. Other passengers wake up one after another, never in sync. Mist covers the aisle floor.",
@@ -135,7 +135,7 @@ ficha("b4_p3", "General desde el frente · 24 mm · fija", ["Se apagan las luces
 ficha("b4_p4", "La ventanita de la puerta delantera · 40 mm · avance seco con el golpe", ["Siluetas se estrellan contra el vidrio."],
       "El avance empieza en el impacto, no antes.", "Lo empuja el golpe.",
       ["infected silhouettes"], "Silhouettes run at the small window of the front door and slam against the glass; the door shakes.",
-      "Close on the small window, 40mm; at the impact a short fast push toward the glass.", "Bangs on the door.", refs=("F10_rojo_pasajeros_hacia_puerta",))
+      "Close on the small window, 40mm, locked off; only at the impact a short fast push toward the glass.", "Bangs on the door.", refs=("F10_rojo_pasajeros_hacia_puerta",))
 ficha("b4_p5", "Barrido desde la puerta delantera hasta Hugo · 28 mm", ["La puerta trasera se abre; todos giran.", "Pitazo; «¡Al último vagón! ¡Rápido!»"],
       "El barrido parte donde terminó la mirada del plano anterior.", "Corte donde ya está el ojo; el giro lo motiva el portazo.",
       ["HUGO", "passengers turning"], "The rear door bursts open and Don Hugo comes in with the antique key held high in his RIGHT hand. He blows a short whistle before the voice. HUGO — GOAL: get everyone out. TACTIC: command.",
@@ -167,7 +167,7 @@ ficha("b5_p4", "Desde el lado izquierdo · 28 mm · en mano", ["Apoya la palma d
 ficha("b5_p5", "Inserto de la palma · 50 mm", ["Corte fino y mancha negra rojiza en la palma derecha."],
       "Igual a la v10.", "Desde su fotograma guía.",
       ["CARMEN (right palm only)"], "Carmen's RIGHT palm on the glass shards: a thin cut and a dark red-black stain that comes from the infected arm, not from her.",
-      "Insert, 50mm.", "Whimper.", refs=("HOJA_carmen", "ESTADO_carmen_palma_v2_palma"))
+      "Insert, 50mm, locked off.", "Whimper.", refs=("HOJA_carmen", "ESTADO_carmen_palma_v2_palma"))
 ficha("b5_p6", "Mismo encuadre que b5_p1 · 40 mm", ["La llave gira, clac; Hugo empuja la puerta."],
       "Mismo encuadre que b5_p1.", "La rima del reloj se resuelve.",
       ["HUGO"], "The key turns, clack. Hugo pulls it out, keeps it in his hand and shoves the door with his shoulder.",
@@ -207,7 +207,7 @@ ficha("b7_p1", "Detrás del grupo · 35 mm · en mano leve", ["Tres golpes de pe
 ficha("b7_p2", "La ventanita desde adentro · 40 mm · se acerca lento", ["Diego aparece; «¡Martina! ¡Martina, ábreme!»", "Mira hacia atrás: sombras."],
       "El avance es lento y empieza con su cara.", "Su urgencia nos acerca; no hay avance sin él.",
       ["DIEGO (behind the glass)"], "Diego's face lands on the smeared glass: wet hair stuck to his forehead, soaked light canvas jacket, RIGHT sleeve torn and stained dark red-black. Behind him only the dark gangway in red light, no sky, no rain. DIEGO — GOAL: get in. TACTIC: beg. After the line he looks back over his shoulder: shadows move at the far end.",
-      "Close on the small window from inside, 40mm, slow push toward the glass.", "His muffled voice through the glass; his gasping.",
+      "Close on the small window from inside, 40mm, smooth slow push toward the glass on a slider (not handheld).", "His muffled voice through the glass; his gasping.",
       dialogue=[("DIEGO", 0.2, "¡Martina! ¡Martina, ábreme!", "out of breath, pleading, the voice breaks")],
       marks="[R] he gasps before «¡Martina!». [T] palm on the glass. Then a look back over his shoulder.", refs=("ESTADO_diego_mojado_herido_v3", "F03_rojo_puerta_desde_dentro_0-45"))
 ficha("b7_p3", "Desde la puerta · 40 mm · en mano leve", ["Martina a la derecha, enfocada.", "Las cabezas se giran hacia ella, una por una."],
@@ -297,23 +297,27 @@ def prompt(sid, dur, f):
           "No music. No subtitles, no captions, no on-screen text."]
     return "\n".join(L)
 
-planos = json.load(open(sys.argv[1])); out = sys.argv[2]
-missing = [p["id"] for p in planos["shots"] if p["id"] not in P]
-assert not missing, missing
-json.dump(dict(leyenda=LEYENDA, bloques=BLOQUES, layout=LAYOUT, planos={k: dict(camara=v["camara"], pasa=v["pasa"]) for k, v in P.items()}),
-          open(os.path.join(out, "fichas.json"), "w"), ensure_ascii=False, indent=1)
-T = ["# Tabla de cambios por plano · prueba barata del cap. 1", "",
-     "El guion v10 queda igual: mismas líneas y mismo orden de beats. Duración = la del plano en la v10 (ya era acción + 0,5 s); ninguna se alargó. La columna «Qué cambié» compara con la cámara que pedía la v10.", "",
-     "| Plano | Dur. | Cámara (dirección · lente · movimiento) | Qué cambié | Por qué |", "|---|---:|---|---|---|"]
-for p in planos["shots"]:
-    f = P[p["id"]]; T.append(f"| {p['id']} | {p['dur']:.1f} s | {f['camara']} | {f['cambio']} | {f['motivo']} |")
-iguales = sum(1 for v in P.values() if v["cambio"].startswith("Igual"))
-T += ["", f"**Resumen:** {len(P) - iguales} planos con cambios de puesta en escena y {iguales} iguales a la v10 porque ya pasaban la checklist del 07. Total {planos['total']} s."]
-open(os.path.join(out, "tabla_cambios.md"), "w").write("\n".join(T) + "\n")
-D = ["# Prompts de video por plano · prueba barata del cap. 1", "",
-     "Borradores. **No se envían sin el OK de Cristián.** Inglés para el modelo; diálogo en español. Voces nativas del modelo (sin pista de ElevenLabs), con su AUDIO LOCK sacado de `produccion/voces.md`. Cada prompt va con el MP4 del gris de ese plano como Video 1 y sus hojas en el orden fijo de la lista.", ""]
-for p in planos["shots"]:
-    D += [f"## {p['id']} · {p['dur']:.1f} s", "", "```text", prompt(p["id"], p["dur"], P[p["id"]]), "```", ""]
-open(os.path.join(out, "prompts_video.md"), "w").write("\n".join(D))
-lens = [len(prompt(p["id"], p["dur"], P[p["id"]])) for p in planos["shots"]]
-print(f"{len(P)} fichas · prompts {min(lens)}–{max(lens)} caracteres · {iguales} planos sin cambio")
+def main():
+    planos = json.load(open(sys.argv[1])); out = sys.argv[2]
+    missing = [p["id"] for p in planos["shots"] if p["id"] not in P]
+    assert not missing, missing
+    json.dump(dict(leyenda=LEYENDA, bloques=BLOQUES, layout=LAYOUT, planos={k: dict(camara=v["camara"], pasa=v["pasa"]) for k, v in P.items()}),
+              open(os.path.join(out, "fichas.json"), "w"), ensure_ascii=False, indent=1)
+    T = ["# Tabla de cambios por plano · prueba barata del cap. 1", "",
+         "El guion v10 queda igual: mismas líneas y mismo orden de beats. Duración = la del plano en la v10 (ya era acción + 0,5 s); ninguna se alargó. La columna «Qué cambié» compara con la cámara que pedía la v10.", "",
+         "| Plano | Dur. | Cámara (dirección · lente · movimiento) | Qué cambié | Por qué |", "|---|---:|---|---|---|"]
+    for p in planos["shots"]:
+        f = P[p["id"]]; T.append(f"| {p['id']} | {p['dur']:.1f} s | {f['camara']} | {f['cambio']} | {f['motivo']} |")
+    iguales = sum(1 for v in P.values() if v["cambio"].startswith("Igual"))
+    T += ["", f"**Resumen:** {len(P) - iguales} planos con cambios de puesta en escena y {iguales} iguales a la v10 porque ya pasaban la checklist del 07. Total {planos['total']} s."]
+    open(os.path.join(out, "tabla_cambios.md"), "w").write("\n".join(T) + "\n")
+    D = ["# Prompts de video por plano · prueba barata del cap. 1", "",
+         "Borradores. **No se envían sin el OK de Cristián.** Inglés para el modelo; diálogo en español. Voces nativas del modelo (sin pista de ElevenLabs), con su AUDIO LOCK sacado de `produccion/voces.md`. Cada prompt va con el MP4 del gris de ese plano como Video 1 y sus hojas en el orden fijo de la lista.", ""]
+    for p in planos["shots"]:
+        D += [f"## {p['id']} · {p['dur']:.1f} s", "", "```text", prompt(p["id"], p["dur"], P[p["id"]]), "```", ""]
+    open(os.path.join(out, "prompts_video.md"), "w").write("\n".join(D))
+    lens = [len(prompt(p["id"], p["dur"], P[p["id"]])) for p in planos["shots"]]
+    print(f"{len(P)} fichas · prompts {min(lens)}–{max(lens)} caracteres · {iguales} planos sin cambio")
+
+if __name__ == "__main__":
+    main()

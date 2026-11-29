@@ -25,3 +25,11 @@
 - Primero escribí que Kling tenía solo 176 créditos: era lo que daba el MCP. **Error mío: Cristián mostró la web con 3.242** (0 de plan + 176 de recarga + 3.066 de bonificación; 3.000 de esos vencen el 18-dic-2026).
 - El MCP sigue viendo 176: los de bonificación sirven solo en la web y la app de Kling. Propuesta corregida en `propuesta_render.md`.
 - Gasto de esta prueba: **0 créditos, 0 USD**.
+
+### 2026-11-29 · ruta mixta y prompts por llamada
+- Cristián eligió la ruta mixta: **H3 Max** (fal, 480p) para las llamadas simples, **Seedance 2.5 draft 480p** para las de más detalle y movimiento (c03b, c04b, c05a, c06a), **Kling 4.0 en la web** con los créditos de bonificación para las de diálogo (c02a, c02b, c07a, c07b), y c05a también en H3 Max para comparar.
+- `blockout/llamadas.py` arma un prompt por llamada desde las mismas fichas: los planos van en orden, con sus tiempos y un HARD CUT donde corta el gris; las voces nativas llevan su AUDIO LOCK, la línea de los cilindros y los diálogos van con el tiempo dentro de la llamada. Las referencias se nombran según el modelo: `@Image1`/`@Video1` en Seedance; `Image 1`/`Video 1` en H3 Max (con `prompt_expansion_mode: disabled`) y en Kling.
+- **Un segundo antes** (regla del 07): cada llamada parte con 1 s de pre-roll, con la vida ya andando en el encuadre del primer plano; en el gris es el primer cuadro congelado, y en el montaje se corta.
+- Checklist del prompter: cada cámara dice fija o en mano; los planos fijos llevan «No push-in, no drift». Se completaron 6 planos que no lo decían (b0_p3, b3_p2, b3_p5, b4_p4, b5_p5, b7_p2) y se regeneró `prompts_video.md`.
+- Cada llamada lleva la hoja de identidad de cada personaje con nombre que aparece en ella, aunque la ficha del plano no la pidiera (por ejemplo, Martina y Tomás en c05a).
+- Costo estimado: ~8,4 USD en fal (H3 Max ~2,1 más el extra no publicado de tokens del video de referencia; Seedance draft ~6,3) + 360 créditos de Kling web. Nada generado todavía.
