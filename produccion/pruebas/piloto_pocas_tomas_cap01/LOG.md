@@ -49,3 +49,28 @@ Empty car, no people. No text, no labels, no signage text, no borders.
 Archivos en el Drive: `cmp_*.png` y `comparacion_nb3_vs_seedream.jpg`.
 
 Total de la tanda: **~0,28 USD de lista** (estimado; cobro real pendiente del panel de fal).
+
+---
+
+## Tanda 2: hojas de personaje v2 y sets (Nano Banana 3, 8-dic-2026)
+
+**OK de Cristian:** sí ("OK", estimado ~0,65 USD de lista).
+**Modelo:** `google/nano-banana-3/edit`, 2K, PNG, 1 imagen por llamada. Hojas en 16:9 con 1 referencia (la hoja v1 del personaje); sets en 9:16 con 2 referencias (planchas F aprobadas).
+**Prompts completos y URLs de referencia:** `prompts_tanda2.md`.
+**Costo:** ~0,068 USD de lista por hoja (1 ref) y ~0,07 por set (2 refs): **~0,65 USD de lista en total**. El MCP de fal no muestra el cobro real; queda pendiente de confirmar en el panel de fal (Billing → Usage).
+
+| Asset | request_id | Salida | Drive | Veredicto |
+|---|---|---|---|---|
+| HOJA_martina_v2 | 01a257da-3ad5-7c13-a344-79b269b79264 | 2720×1530 | 1CbliRbiwmyh0St6C08keDR23NpRU5cRO | **Aceptada.** Tres vistas, abrigo gris, suéter avena, bolso cruzado y botas iguales en las tres. |
+| HOJA_tomas_v2 | 01a257da-3a96-7d62-8755-c63fb9193d11 | 2720×1530 | 16bg6kbXdNkMwZ-I8mxeaqxcLX8bvwlLw | **Aceptada.** Parka azul, suéter gris y lentes consistentes. Se ve algo "catálogo"; sirve como referencia. |
+| HOJA_diego_v2_cap01 | 01a257da-3ad1-7e60-947c-938a520ec9e9 | 2720×1530 | 1WubESNnYTNe27Wju3hr9xRAQimXoapxN | **Aceptada.** La manga rota con manchas oscuras está en el brazo DERECHO en el frente y en la espalda; el perfil muestra el lado izquierdo, limpio. Mochila consistente. |
+| HOJA_carmen_v2 | 01a257da-3ad5-7c13-a344-79a000bf9ccb | 2720×1530 | 1uhEsCB5ZwcdRDxHtQ8gpEMtB0GeOr2ai | **Aceptada.** Abrigo café, uniforme celeste, bolsa de tela y zapatos blancos iguales en las tres. |
+| HOJA_ivan_v2 | 01a257da-3acb-7d31-ae3e-81499c07260a | 2720×1530 | 1FQo53plY8bHa3IIgkFC2l1VV3niGdyJt | **Aceptada.** Chaqueta con bandas reflectantes, polerón gris y botas con barro consistentes. |
+| HOJA_hugo_v2 | 01a257da-3ad5-7e20-998d-bca7a0452f75 | 2720×1530 | 1mWQ04UwPIAehvQP_VFdgLpsvDym1Vier | **Aceptada.** Uniforme azul con gorra, silbato y llaves; sin logos ni insignias. |
+| SET_v5_hacia_atras | 01a257da-3ad7-7ed1-8b94-7170b3a740ec | 1530×2720 | 1CaoH9FlKdsS3Z7auCqK1F2L9TuSeHzw- | **Aceptada.** Ámbar bajo, solo luces prácticas, respaldos hacia cámara. |
+| SET_v5_contraplano | 01a257da-3ad5-7cc1-bdfc-399ec04ffa83 | 1530×2720 | 1lkpbClfmaY0cuJdvPYzK7YbxIYyEXOmE | **Aceptada con nota.** Los asientos quedan de frente (el contraplano se lee por la orientación de los asientos), pero la puerta del fondo es la misma que en la otra toma: el modelo no inventó un extremo distinto. Sirve porque el vagón es simétrico. |
+| SET_ultimo_vagon_rojo | 01a257da-3d7b-7e31-b3e2-2bd21e0a8017 | 1530×2720 | 1akDHR-QYAqHjK2hRFGxeiStdJv4PZUd1 | **Aceptada.** Rojo de emergencia con un tubo frío sobre la puerta, como pide la tabla "Estado del mundo" de la v10. |
+
+**Perfiles:** los seis miran a la izquierda de pantalla, como pedía el prompt.
+
+Tableros de revisión en el Drive: `tanda2_hojas_board.jpg` (1u0k9W6C6J5aVcSe7ZCdu7p7uq-BaLL7E) y `tanda2_sets_board.jpg` (1wwLg18I-1z6sGezuyD2IWw01Fi04gXap).
