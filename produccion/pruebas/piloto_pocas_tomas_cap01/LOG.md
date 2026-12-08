@@ -83,4 +83,6 @@ Tableros de revisión en el Drive: `tanda2_hojas_board.jpg` (1u0k9W6C6J5aVcSe7ZC
 **Modelo:** `alibaba/happy-wan/reference-to-video`, 720p, 9:16, 31 s, audio nativo (sin audio de referencia). request_id `01a257e2-4727-7d52-a98b-6a670eb0f2cd`, submission_key `euv-ppt-T2-happywan-720-v1`.
 **Referencias:** 12 imágenes (6 hojas v2, llave, palma de Carmen, 4 cuadros de luz y set) y el gris del tramo como Video 1. Prompt completo y URLs: `prompt_T2.md`.
 **Costo de lista:** 31 s × 0,10 + 31 s de video de entrada × 0,10 ≈ 6,2 USD. Cobro real: pendiente del panel de fal.
-**Estado:** en render (resultado y revisión abajo cuando termine).
+**Resultado: RECHAZADA, sin salida.** Después de ~30 min en render (enviada ~22:59 UTC, resuelta antes de las 23:40 UTC), fal devolvió HTTP 422 `content_policy_violation`: "The content could not be processed because it contained material flagged by a content checker". El sistema no dice qué parte lo activó (prompt, imágenes o video). No hay video que revisar ni comparar con el render v1.
+**Cobro:** desconocido; hay que ver en el panel de fal si se cobró la llamada fallida.
+**Qué no se hace:** no se reenvía la misma entrada; un nuevo intento requiere una versión revisada y el OK de Cristian.
