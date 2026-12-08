@@ -11,4 +11,6 @@ Prueba aparte del piloto (`claude/piloto-cap01`) y de la prueba barata (`claude/
 | Archivo | Qué tiene |
 |---|---|
 | `verificacion_modelos.md` | Paso 0: HappyWan, Nano Banana 3 y Seedream 5.5 (endpoint, límites, precio, fuente) |
+| `plan_tomas.md` | Agrupación de los 43 planos en 3 llamadas, costo por llamada y la toma de prueba |
+| `reglas_direccion.md` | Las 24 reglas de sirlifehacker adaptadas al cap. 1, con la línea para el prompt |
 | `LOG.md` | Cada generación: modelo, parámetros, prompt, referencias, costo, veredicto |
