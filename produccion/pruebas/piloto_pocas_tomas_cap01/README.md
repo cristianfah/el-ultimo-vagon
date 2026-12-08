@@ -14,4 +14,5 @@ Prueba aparte del piloto (`claude/piloto-cap01`) y de la prueba barata (`claude/
 | `plan_tomas.md` | Agrupación de los 43 planos en 3 llamadas, costo por llamada y la toma de prueba |
 | `reglas_direccion.md` | Las 24 reglas de sirlifehacker adaptadas al cap. 1, con la línea para el prompt |
 | `prompts_tanda2.md` | Prompts completos y referencias de las 9 llamadas de la tanda 2 (hojas v2 y sets) |
+| `prompt_T2.md` | Prompt completo, parámetros y referencias de la toma de prueba T2 (HappyWan) |
 | `LOG.md` | Cada generación: modelo, parámetros, prompt, referencias, costo, veredicto |

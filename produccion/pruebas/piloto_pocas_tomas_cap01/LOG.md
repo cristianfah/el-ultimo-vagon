@@ -74,3 +74,13 @@ Total de la tanda: **~0,28 USD de lista** (estimado; cobro real pendiente del pa
 **Perfiles:** los seis miran a la izquierda de pantalla, como pedía el prompt.
 
 Tableros de revisión en el Drive: `tanda2_hojas_board.jpg` (1u0k9W6C6J5aVcSe7ZCdu7p7uq-BaLL7E) y `tanda2_sets_board.jpg` (1wwLg18I-1z6sGezuyD2IWw01Fi04gXap).
+
+---
+
+## Toma de prueba T2: bloques 5 a 7 en HappyWan (8-dic-2026)
+
+**OK de Cristian:** sí ("dale", estimado ~6,2 USD de lista).
+**Modelo:** `alibaba/happy-wan/reference-to-video`, 720p, 9:16, 31 s, audio nativo (sin audio de referencia). request_id `01a257e2-4727-7d52-a98b-6a670eb0f2cd`, submission_key `euv-ppt-T2-happywan-720-v1`.
+**Referencias:** 12 imágenes (6 hojas v2, llave, palma de Carmen, 4 cuadros de luz y set) y el gris del tramo como Video 1. Prompt completo y URLs: `prompt_T2.md`.
+**Costo de lista:** 31 s × 0,10 + 31 s de video de entrada × 0,10 ≈ 6,2 USD. Cobro real: pendiente del panel de fal.
+**Estado:** en render (resultado y revisión abajo cuando termine).
